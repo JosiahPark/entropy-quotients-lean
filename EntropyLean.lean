@@ -18,6 +18,7 @@ import EntropyLean.Fibring
 import EntropyLean.FourSample
 import EntropyLean.FourSamplePosterior
 import EntropyLean.FourSampleSplitting
+import EntropyLean.ImprovedConst
 import EntropyLean.Increment
 import EntropyLean.Information
 import EntropyLean.Interaction
